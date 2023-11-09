@@ -11,11 +11,11 @@ Geraldine cherche à développer un outil centralisé pour la maintenance de ses
 
 ## 4. Fonctionnalités Requises
    ### a. Dashboard
-       * Un tableau de bord affichant l'état de chaque site, y compris sa disponibilité, son fonctionnement et ses performances.
-       * Capacité à détecter des problèmes potentiels sur chaque site, en fournissant des indications sur les raisons de dysfonctionnement 
-*         (par exemple: délais, temps de chargement de la page, erreurs HTTP 500, problèmes au niveau du code, erreurs de serveur
-*         ou problèmes de connectivité IP).
-       * Interface de commande pour effectuer des vérifications et des modifications sur les sites, adaptée à l'utilisation de lignes de commande.
+       - Un tableau de bord affichant l'état de chaque site, y compris sa disponibilité, son fonctionnement et ses performances.
+       - Capacité à détecter des problèmes potentiels sur chaque site, en fournissant des indications sur les raisons de dysfonctionnement 
+         (par exemple: délais, temps de chargement de la page, erreurs HTTP 500, problèmes au niveau du code, erreurs de serveur
+         ou problèmes de connectivité IP).
+       - Interface de commande pour effectuer des vérifications et des modifications sur les sites, adaptée à l'utilisation de lignes de commande.
 
    ### b. Configuration personnalisée
       - Possibilité de configurer des tests spécifiques pour chaque type de site (statique, CMS, sur mesure).
