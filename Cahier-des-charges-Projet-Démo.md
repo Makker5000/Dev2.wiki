@@ -1,4 +1,4 @@
-#** Cahier des charges - Outil de Gestion de Maintenance de Sites Web – Projet Démo**
+# **Cahier des charges - Outil de Gestion de Maintenance de Sites Web – Projet Démo**
 
 ## 1. Présentation du client
 Geraldine Durand, développeuse web fullstack, travaille en freelance depuis plus de 10 ans. Elle offre des services de développement sur mesure dans divers domaines, notamment le backend en NodeJS, le frontend en JS avec React, Vue, et Angular, ainsi que Django en Python. Ses clients sont principalement de petites entreprises, voire des très petites entreprises. En plus du développement, elle assure la mise en production, y compris la gestion de serveurs dédiés et d'hébergements cloud, ainsi que la maintenance, les mises à jour et les interventions en cas de panne sur les sites.
